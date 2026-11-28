@@ -13,7 +13,6 @@ const Sound = () => {
         setIsPlaying(newState);
 
         if (!loaded && audioRef.current) {
-            // отложенно назначаем src, чтобы предотвратить раннюю загрузку файла
             audioRef.current.src = "/audio/Ancient Traditional Japanese Music - Mountain Pass.mp3";
             setLoaded(true);
         }

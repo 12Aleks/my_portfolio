@@ -27,7 +27,6 @@ export default function HomeClient() {
 
     return (
         <>
-
             <div className="absolute w-full left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex justify-between xl:hidden">
                 <div className="flex flex-col gap-4 sm:gap-6 m-3">
                     {leftLinks.map((data) => (
@@ -50,7 +49,6 @@ export default function HomeClient() {
           w-[300px] sm:w-[400px] 2xl-only:w-[500px] 3xl:w-[600px] 4xl:w-[650px]
           -z-20 brightness-90 me-[6vw] 2xl:ms-[10vw] 3xl:ms-[15vw] mb-[35vh]">
 
-
                     <Image
                         src="/frontpage/redmoon.webp"
                         alt="Red Moon placeholder"
@@ -62,7 +60,6 @@ export default function HomeClient() {
                             modelReady ? "opacity-0" : "opacity-100"
                         )}
                     />
-
 
                     {show3D && (
                         <RenderModel

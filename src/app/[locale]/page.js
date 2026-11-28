@@ -1,7 +1,12 @@
 import Image from "next/image";
 import MainContent from "@/components/home/MainContent";
 import HomeClient from "@/components/home/HomeClient";
+import { getTranslatedMetadata } from "@/app/[locale]/metadata";
 
+export async function generateMetadata({ params }) {
+    const { locale } = await params;
+    return getTranslatedMetadata(locale, "home");
+}
 
 export default function Home() {
     return (
@@ -9,7 +14,7 @@ export default function Home() {
 
             <Image
                 src="/background/japan_castle_1.webp"
-                alt="background"
+                alt=""
                 fill
                 sizes="100vw"
                 priority={false}
@@ -33,7 +38,7 @@ export default function Home() {
 
             <Image
                 src="/frontpage/abstract-red-background-left.webp"
-                alt="background"
+                alt=""
                 width={800}
                 height={500}
                 loading="lazy"
@@ -42,7 +47,7 @@ export default function Home() {
             />
             <Image
                 src="/frontpage/abstract-red-background-right.webp"
-                alt="background"
+                alt=""
                 loading="lazy"
                 width={800}
                 height={500}
