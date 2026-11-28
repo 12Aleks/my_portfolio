@@ -2,9 +2,8 @@
 User-agent: *
 Allow: /
 
-Disallow: /admin/
-Disallow: /api/
-Disallow: /private/
+# Host
+Host: https://www.frontendpolska.pl
 
 # Sitemaps
 Sitemap: https://www.frontendpolska.pl/sitemap.xml

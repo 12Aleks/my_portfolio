@@ -1,44 +1,88 @@
-export async function getTranslatedMetadata(locale) {
+const SITE_URL = "https://www.frontendpolska.pl";
+const SITE_NAME = "Oleksii Koba";
+const TITLE_SUFFIX = {
+    pl: "Oleksii Koba | Front-End Developer",
+    en: "Oleksii Koba | Front-End Developer",
+    de: "Oleksii Koba | Front-End-Entwickler",
+    ru: "Oleksii Koba | Front-End разработчик",
+    ua: "Oleksii Koba | Front-End розробник",
+};
+
+const LOCALES = ["pl", "en", "de", "ru", "ua"];
+
+const HREFLANG = { pl: "pl", en: "en", de: "de", ru: "ru", ua: "uk" };
+const OG_LOCALE = { pl: "pl_PL", en: "en_US", de: "de_DE", ru: "ru_RU", ua: "uk_UA" };
+
+const PAGE_PATH = { home: "", project: "/projects", about: "/about", contact: "/contact" };
+
+const loaders = {
+    pl: () => import("../../../messages/pl.json"),
+    en: () => import("../../../messages/en.json"),
+    de: () => import("../../../messages/de.json"),
+    ru: () => import("../../../messages/ru.json"),
+    ua: () => import("../../../messages/ua.json"),
+};
+
+export async function getTranslatedMetadata(locale, page = "home") {
+    const safeLocale = LOCALES.includes(locale) ? locale : "pl";
+
     let messages;
     try {
-        switch (locale) {
-            case "en":
-                messages = (await import("../../../messages/en.json")).default;
-                break;
-            case "de":
-                messages = (await import("../../../messages/de.json")).default;
-                break;
-            case "ru":
-                messages = (await import("../../../messages/ru.json")).default;
-                break;
-            case "ua":
-                messages = (await import("../../../messages/ua.json")).default;
-                break;
-            default:
-                messages = (await import("../../../messages/pl.json")).default;
-        }
+        messages = (await loaders[safeLocale]()).default;
     } catch (error) {
         console.error("Error loading metadata:", error);
-        messages = { metadata: { title: "Default Title", description: "Default Description", keywords: "" } };
+        messages = (await loaders.pl()).default; // фолбэк на польский, а не на "Default Title"
     }
 
+    const meta = messages.metadata;
+    const isHome = page === "home";
+    const pageMeta = isHome ? meta : meta[page];
+
+    const title = isHome
+        ? meta.title
+        : `${pageMeta.title} – ${TITLE_SUFFIX[safeLocale]}`;
+    const description = pageMeta.description;
+
+    const ogTitle = isHome ? meta.og.title : title;
+    const ogDescription = isHome ? meta.og.description : description;
+
+    const path = `/${safeLocale}${PAGE_PATH[page] ?? ""}`;
+
+    const languages = Object.fromEntries(
+        LOCALES.map((l) => [HREFLANG[l], `/${l}${PAGE_PATH[page] ?? ""}`])
+    );
+    languages["x-default"] = `/en${PAGE_PATH[page] ?? ""}`;
+
+    const ogImage = {
+        url: "/imageMeta.webp",
+        width: 1200,
+        height: 630,
+        alt: "Oleksii Koba – Front-End Developer",
+    };
+
     return {
-        title: messages.metadata.title,
-        description: messages.metadata.description,
-        keywords: messages.metadata.keywords,
+        metadataBase: new URL(SITE_URL),
+        title: { absolute: title },
+        description,
+        alternates: {
+            canonical: path,
+            languages,
+        },
         openGraph: {
-            title: messages.metadata.title,
-            description: messages.metadata.description,
-            images: [
-                { url: "/imageMeta.webp", width: 1200, height: 750, alt: "Oleksii Koba - Full Stack Developer" },
-                { url: "/logo_bg.png", width: 290, height: 290, alt: "Oleksii Koba Logo" }
-            ],
+            type: "website",
+            siteName: SITE_NAME,
+            url: path,
+            locale: OG_LOCALE[safeLocale],
+            alternateLocale: LOCALES.filter((l) => l !== safeLocale).map((l) => OG_LOCALE[l]),
+            title: ogTitle,
+            description: ogDescription,
+            images: [ogImage],
         },
         twitter: {
             card: "summary_large_image",
-            title: messages.metadata.title,
-            description: messages.metadata.description,
-            image: "/imageMeta.webp",
+            title: ogTitle,
+            description: ogDescription,
+            images: [ogImage.url],
         },
         icons: {
             icon: "/favicone/favicon.ico",
