@@ -1,8 +1,23 @@
 {
-  "metadata": {
-    "title": "Oleksii Koba • Portfolio Frontend & Full Stack Developera",
-    "description": "Profesjonalny Front-End Developer – Tworzenie nowoczesnych interfejsów, optymalizacja i skalowalne rozwiązania. Jestem doświadczonym Front-End Developerem z ponad 7-letnim stażem w pracy nad nowoczesnymi aplikacjami webowymi i stronami internetowymi. Specjalizuję się w CMS Drupal 8/9/10, Twig, JavaScript, Bootstrap, SCSS i HTML, a także w tworzeniu dynamicznych interfejsów z wykorzystaniem React, Next.js, TypeScript i Tailwind CSS. Moje projekty są zawsze responsywne, zoptymalizowane pod kątem wydajności i SEO, dostosowane do potrzeb użytkowników i nowoczesnych trendów. Mam doświadczenie zarówno w samodzielnym prowadzeniu projektów, jak i pracy w zespole developerskim, ściśle współpracując z UX/UI designerami, backend developerami oraz specjalistami SEO. Tworzę inteligentne i estetyczne rozwiązania, które spełniają wymagania biznesowe oraz zapewniają doskonałe wrażenia użytkownika. Moje umiejętności obejmują również integrację API, optymalizację kodu, poprawę Core Web Vitals oraz dostosowanie stron do wymagań WCAG i dostępności cyfrowej. Zajmuję się również migracją i modernizacją istniejących systemów, dostosowując je do aktualnych standardów technologicznych. Jeśli szukasz doświadczonego Front-End Developera, który łączy estetykę, funkcjonalność i nowoczesne technologie – zapraszam do kontaktu!",
-    "keywords": "frontend deweloper, portfolio dewelopera, tworzenie stron internetowych, responsywne kodowanie, rozwój w React i Next.js, kodowanie w Tailwind CSS, integracja API, rozwój w Drupal i WordPress, optymalizacja Core Web Vitals, SEO i dostępność (WCAG)"
+  "metadata":  {
+      "title": "Oleksii Koba – Front-End Developer (React, Next.js, Drupal)",
+      "description": "Front-End Developer z ponad 7-letnim doświadczeniem: React, Next.js, TypeScript, Drupal. Szybkie i responsywne strony oraz aplikacje internetowe. Otwarty na pracę zdalną.",
+      "og": {
+        "title": "Oleksii Koba – Front-End Developer",
+        "description": "React, Next.js, TypeScript i Drupal. Szybkie i responsywne strony oraz aplikacje internetowe."
+      },
+      "project": {
+        "title": "Projekty",
+        "description": "Wybrane realizacje: strony korporacyjne w Drupal 10, aplikacje w Next.js i React oraz projekty WordPress. Zobacz działające wdrożenia i kod źródłowy."
+      },
+      "about": {
+        "title": "O mnie",
+        "description": "Ponad 7 lat doświadczenia we front-endzie: Drupal 7–10, Twig, SCSS, React i Next.js. Poznaj moje doświadczenie, technologie oraz podejście do pracy."
+      },
+      "contact": {
+        "title": "Kontakt",
+        "description": "Masz projekt lub ofertę pracy zdalnej? Napisz do mnie przez formularz – chętnie porozmawiam o możliwościach współpracy."
+      }
   },
   "navigation": {
     "home": "Strona główna",
@@ -56,12 +71,41 @@
       "description": "Zastrzegamy sobie prawo do aktualizacji niniejszej polityki. Wszelkie zmiany będą publikowane na tej stronie, w tym w odniesieniu do wykorzystywania narzędzi analitycznych takich jak Google Analytics."
     }
   },
+  "technologies": [
+    {
+      "key": "technology",
+      "title": "Nowoczesne technologie",
+      "subtitle": "Next.js, React",
+      "description": "Tworzę skalowalne i reużywalne interfejsy oparte na komponentach React."
+    },
+    {
+      "key": "speed",
+      "title": "Szybkość i SEO",
+      "subtitle": "Interaktywny UI",
+      "description": "Aplikacje zoptymalizowane pod SEO, wydajność i nowoczesne standardy webowe."
+    },
+    {
+      "key": "responsive",
+      "title": "Responsywny design",
+      "subtitle": "Tailwind CSS, Bootstrap",
+      "description": "Nowoczesny, spójny UI tworzony w podejściu utility-first."
+    }
+  ],
   "home": {
     "title": "Cześć! Jestem Oleksii, Front End Developerem z Polski, obecnie poszukuję pełnoetatowej pracy zdalnej. Większość projektów w moim portfolio to projekty zbudowane na CMS Drupal, ale mam także komercyjne doświadczenie w tworzeniu aplikacji webowych z użyciem Next.js i React.",
     "firstSubtitle": "Nowoczesne, szybkie i responsywne strony oraz aplikacje internetowe.",
     "secondSubtitle": "Specjalizacja: React, Next.js, TypeScript, CMS Drupal, Tailwind CSS, Bootstrap.",
     "leftButton": "Zobacz realizacje",
-    "rightButton": "Podejmij współpracę"
+    "rightButton": "Podejmij współpracę",
+    "firstBlockTitle": "Nowoczesne technologie",
+    "firstBlockSubTitle": "Next.js, React",
+    "firstBlockDescription": "Tworzę skalowalne i reużywalne interfejsy oparte na komponentach React.",
+    "secondBlockTitle": "Szybkość i SEO",
+    "secondBlockSubTitle": "Interaktywny UI",
+    "secondBlockDescription": "Aplikacje zoptymalizowane pod SEO, wydajność i nowoczesne standardy webowe.",
+    "thirdBlockTitle": "Responsywny design",
+    "thirdBlockSubTitle": "Tailwind CSS, Bootstrap",
+    "thirdBlockDescription": "Nowoczesny, spójny UI tworzony w podejściu utility-first."
   },
   "contact": {
     "title": "Kontakt",
@@ -137,6 +181,10 @@
     "newTermaheat": {
       "name": "Nowa strona korporacyjna Termaheat (produkty grzewcze)",
       "description": "Odpowiadałem za frontend oraz wybrane funkcjonalności backendowe na początkowym etapie tworzenia strony, opierając się na layoutach z Figmy."
+    },
+    "mido": {
+      "name": "Strona korporacyjna Mido",
+      "description": "Przeprowadzenie optymalizacji i rebrandingu istniejącej strony www, korekta błędów w stylach SCSS, poprawa responsywności (RWD) oraz optymalizacja metadanych SEO."
     },
     "testingApp": {
       "name": "Aplikacja webowa do testowania i oceny wiedzy",

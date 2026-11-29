@@ -1,8 +1,23 @@
 {
   "metadata": {
-    "title": "Oleksii Koba • Frontend & Full Stack Developer Portfolio",
-    "description": "Professional Front-End Developer – Creating Modern Interfaces, Optimization, and Scalable Solutions. I am an experienced Front-End Developer with over 7 years of experience working on modern web applications and websites. I specialize in CMS Drupal 8/9/10, Twig, JavaScript, Bootstrap, SCSS, and HTML, as well as building dynamic interfaces using React, Next.js, TypeScript, and Tailwind CSS. My projects are always responsive, performance-optimized, and SEO-friendly, designed with a user-centric approach and modern trends in mind. I have experience both in independent project development and working in a team, collaborating closely with UX/UI designers, backend developers, and SEO specialists. I create intelligent and aesthetically pleasing solutions that meet business requirements and provide an excellent user experience. My skills also include API integration, code optimization, improving Core Web Vitals, and adapting websites to WCAG and digital accessibility standards. Additionally, I work on modernizing and migrating existing systems, aligning them with current technological standards. If you are looking for an experienced Front-End Developer who combines aesthetics, functionality, and modern technologies – feel free to contact me!",
-    "keywords": "frontend developer, developer portfolio, website development, responsive coding, React and Next.js development, Tailwind CSS coding, API integration, Drupal and WordPress development, Core Web Vitals optimization, SEO and accessibility (WCAG)"
+    "title": "Oleksii Koba – Front-End Developer (React, Next.js, Drupal)",
+    "description": "Front-End Developer with 7+ years of experience: React, Next.js, TypeScript, Drupal. Fast, responsive websites and web apps. Open to remote work.",
+    "og": {
+      "title": "Oleksii Koba – Front-End Developer",
+      "description": "React, Next.js, TypeScript, and Drupal. Fast and responsive websites and web applications."
+    },
+    "project": {
+      "title": "Projects",
+      "description": "Selected work: corporate websites built with Drupal 10, Next.js and React applications, and WordPress projects. Explore live websites and source code."
+    },
+    "about": {
+      "title": "About Me",
+      "description": "7+ years of front-end experience: Drupal 7–10, Twig, SCSS, React, and Next.js. Learn more about my experience, technologies, and approach to work."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Have a project or a remote job opportunity? Get in touch via the contact form – I'd be happy to discuss working together."
+    }
   },
   "navigation": {
   "home": "Home",
@@ -61,7 +76,16 @@
     "firstSubtitle": "Modern, fast, and responsive websites and web applications.",
     "secondSubtitle": "Specialization: React, Next.js, TypeScript, Drupal CMS, Tailwind CSS, Bootstrap.",
     "leftButton": "See projects",
-    "rightButton": "Start collaboration"
+    "rightButton": "Start collaboration",
+    "firstBlockTitle": "Modern Technologies",
+    "firstBlockSubTitle": "Next.js, React",
+    "firstBlockDescription": "I create scalable and reusable interfaces based on React components.",
+    "secondBlockTitle": "Speed & SEO",
+    "secondBlockSubTitle": "Interactive UI",
+    "secondBlockDescription": "Applications optimized for SEO, performance, and modern web standards.",
+    "thirdBlockTitle": "Responsive Design",
+    "thirdBlockSubTitle": "Tailwind CSS, Bootstrap",
+    "thirdBlockDescription": "Modern, consistent UI built with a utility-first approach."
   },
   "contact": {
     "title": "Contact",
@@ -137,6 +161,10 @@
     "newTermaheat": {
       "name": "New corporate website for Termaheat (heating products)",
       "description": "I was responsible for the frontend and selected backend functionalities at the initial stage of website development, based on layouts from Figma."
+    },
+    "mido": {
+      "name": "Mido Corporate Website",
+      "description": "Performed optimization and rebranding of the existing corporate website, including fixing CSS-related issues, enhancing responsive design (RWD), and improving SEO metadata."
     },
     "testingApp": {
       "name": "Web application for testing and knowledge assessment",

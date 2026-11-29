@@ -1,5 +1,9 @@
 /** @type {import('next').NextConfig} */
+
 const nextConfig = {
+    compress: true,
+    swcMinify: true,
+    
     async headers() {
         return [
             {
@@ -62,13 +66,38 @@ const nextConfig = {
                     },
                 ],
             },
+            {
+                source: "/:path*",
+                headers: [
+                    {
+                        key: "X-Content-Type-Options",
+                        value: "nosniff",
+                    },
+                    {
+                        key: "X-Frame-Options",
+                        value: "SAMEORIGIN",
+                    },
+                    {
+                        key: "X-XSS-Protection",
+                        value: "1; mode=block",
+                    },
+                ],
+            },
         ];
     },
+    
     images: {
-        domains: ['www.codewars.com'],
-
+        formats: ["image/avif", "image/webp"],
+        remotePatterns: [
+            {
+                protocol: 'https',
+                hostname: 'www.codewars.com',
+                pathname: '/**',
+            }
+        ],
     },
 };
+
 
 export default nextConfig;
 
