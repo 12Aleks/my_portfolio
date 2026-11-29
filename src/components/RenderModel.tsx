@@ -5,7 +5,13 @@ import clsx from "clsx";
 import {Environment} from "@react-three/drei";
 import useDelayedRender from "@/app/customHook/useDelayedRender";
 
-const RenderModel = ({children, className, light}) => {
+type RenderModelType = {
+    children: React.ReactNode,
+    className?: string,
+    light?: string
+}
+
+const RenderModel = ({children, className, light}: RenderModelType) => {
     const isLoaded = useDelayedRender(500);
 
     return (
@@ -27,7 +33,7 @@ const RenderModel = ({children, className, light}) => {
             )}
         >
             {children}
-            {light && <Environment preset={light} />}
+            {light && <Environment preset="night" />}
         </Canvas>
     );
 };
